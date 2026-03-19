@@ -1,0 +1,110 @@
+{
+  "site": "lolcmoliya.tj",
+  "extracted_date": "2026-03-19",
+  "primary_navigation": [
+    {
+      "label": "Главная",
+      "url": "/",
+      "children": []
+    },
+    {
+      "label": "О компании",
+      "url": "/about/",
+      "children": [
+        {"label": "О Компании", "url": "/about/"},
+        {"label": "Руководство", "url": "/management/"},
+        {"label": "Филиалы", "url": "/branches/"},
+        {"label": "Вакансии", "url": "/vakansija/"},
+        {"label": "Реквизиты и контакты", "url": "/details/"}
+      ]
+    },
+    {
+      "label": "Кредиты",
+      "url": "#",
+      "children": [
+        {"label": "На необходимые нужды", "url": "/standard/"},
+        {"label": "На ремонт жилья", "url": "/for-home-renovation/"},
+        {"label": "Для малого и среднего бизнеса", "url": "/business/"},
+        {"label": "От Фонда рефинансирования", "url": "/refinancing/"},
+        {"label": "Осон (Лёгкий)", "url": "/easy/"},
+        {"label": "Осон+", "url": "/easy-plus/"},
+        {"label": "Сабз", "url": "/sabz/"},
+        {"label": "Предпринимательство", "url": "/entrepreneurship/"},
+        {"label": "Зелёный", "url": "/green/"},
+        {"label": "Народные ремёсла и туризм", "url": "/folk-crafts-and-tourism/"},
+        {"label": "Ломбард", "url": "/lombard/"},
+        {"label": "Экспресс", "url": "/express/"},
+        {"label": "Для юридических лиц", "url": "/legal_entities/"},
+        {"label": "Автокредит", "url": "/lolc-promo/"}
+      ]
+    },
+    {
+      "label": "Депозиты",
+      "url": "#",
+      "children": [
+        {"label": "Акционный \"Успех\"", "url": "/success/"},
+        {"label": "Сберегательный \"Захира\"", "url": "/zakhira/"},
+        {"label": "Накопительный TJS", "url": "/cumulative/"},
+        {"label": "Накопительный USD", "url": "/cumulative-usd/"},
+        {"label": "Накопительный RUB", "url": "/cumulative-rub/"},
+        {"label": "Успешный мигрант", "url": "/migrant/"},
+        {"label": "Детский депозит", "url": "/childrens/"},
+        {"label": "Для юр. лиц (TJS)", "url": "/deposit-tjs/"},
+        {"label": "Для юр. лиц (USD)", "url": "/deposit-usd/"}
+      ]
+    },
+    {
+      "label": "Карты",
+      "url": "#",
+      "children": [
+        {"label": "Наши клиенты", "url": "/our-clients/"},
+        {"label": "Зарплатный проект", "url": "/salary-project/"},
+        {"label": "MCard", "url": "/mcard/"}
+      ]
+    },
+    {
+      "label": "Переводы",
+      "url": "/perevody/",
+      "children": []
+    },
+    {
+      "label": "Новости",
+      "url": "/category/news/",
+      "children": []
+    },
+    {
+      "label": "Контакты",
+      "url": "/contact/",
+      "children": []
+    }
+  ],
+  "footer_navigation": [
+    {
+      "section": "Правовая информация",
+      "links": [
+        {"label": "Права и защита клиента", "url": "/client-rights-and-protection/"},
+        {"label": "Политика конфиденциальности", "url": "/privacy/"},
+        {"label": "Публичная оферта", "url": "/public-offer/"},
+        {"label": "Учредительные документы", "url": "/constituent-documents/"},
+        {"label": "Финансовые отчеты", "url": "/financial-reports/"},
+        {"label": "Фонд страхования депозитов", "url": "/fond-strahovanija/"}
+      ]
+    },
+    {
+      "section": "Социальные сети",
+      "links": [
+        {"label": "Facebook", "url": "https://www.facebook.com/LOLCMoliya"},
+        {"label": "Instagram", "url": "https://www.instagram.com/lolc.moliya"},
+        {"label": "LinkedIn", "url": "https://www.linkedin.com/company/lolc-moliya"},
+        {"label": "Telegram", "url": "#"},
+        {"label": "WhatsApp", "url": "#"}
+      ]
+    }
+  ],
+  "utility_pages": [
+    {"label": "Форма заявки на кредит", "url": "/loan-form/"},
+    {"label": "Форма заявки на депозит", "url": "/deposit-form/"},
+    {"label": "BTL форма", "url": "/btl-form/"},
+    {"label": "HR форма", "url": "/hr-form/"}
+  ]
+}

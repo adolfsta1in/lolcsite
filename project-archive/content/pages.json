@@ -1,0 +1,790 @@
+{
+  "site": "lolcmoliya.tj",
+  "organization": "МДО LOLC \"Молия\" (ООО МДО ЛОЛС \"МОЛИЯ\")",
+  "total_pages": 48,
+  "extracted_date": "2026-03-19",
+  "pages": [
+    {
+      "id": 2256,
+      "title": "О Компании",
+      "slug": "about",
+      "url": "https://lolcmoliya.tj/about/",
+      "date": "2024-05-13",
+      "modified": "2026-03-03",
+      "category": "corporate",
+      "content": {
+        "heading": "О КОМПАНИИ",
+        "subheading": "Наша миссия — сделать вашу жизнь проще.",
+        "history": "МДО ЛОЛС «МОЛИЯ» начало свою деятельность с Общество с ограниченной ответственностью Микрокредитная депозитная организация «Фазо С» в мае 2009. С апреля 2022 года по сегодняшний день учредителем организации является LOLC Central Asia Private Limited, который является частью LOLC Holdings имеющая свои представительства в 24 странах мира. В связи с этим в Едином государственном реестре юридических лиц компания зарегистрирована под брендом ООО МДО ЛОЛС «МОЛИЯ».",
+        "strategy": "Стратегия Компании базируется на диверсифицированном подходе к предоставлению широкого спектра услуг с ключевым фокусом на предоставление высокого качества предоставляемых финансовых продуктов и услуг...банковские услуги становятся доступными большей части населения Страны и тем самым, увеличивается возможность привлечения к финансовым услугам новых клиентов.",
+        "timeline": [
+          {"date": "19 мая 2009", "event": "Общество с ограниченной ответственностью «Фазо С» было создано как Фонд малого кредитования «Рассо Садр»"},
+          {"date": "16 июля 2012", "event": "Сменило название на ОсОО «Сармоя Хикмат»"},
+          {"date": "01 апреля 2022", "event": "Компанию приобрела «LOLC Central Asia Private Limited» и она была переименована в ООО «Молия»"}
+        ],
+        "statistics": {
+          "employees": "180+",
+          "years": "16 лет успешного развития",
+          "branches": "12+",
+          "clients": "15 000+"
+        },
+        "management": {
+          "executive": [
+            {"name": "Одинаев Хуршед Ниёзмухаммадович", "position": "Генеральный директор"},
+            {"name": "Мазбутов Гайрат Аюбжанович", "position": "Первый Заместитель Генерального Директора"},
+            {"name": "Мирзоев Абдулфайз Сайджабородович", "position": "Руководитель Коммерческой Дирекции"}
+          ],
+          "board_of_directors": "Listed on management page"
+        }
+      }
+    },
+    {
+      "id": 2261,
+      "title": "Реквизиты и контакты",
+      "slug": "details",
+      "url": "https://lolcmoliya.tj/details/",
+      "date": "2024-05-13",
+      "modified": "2024-06-05",
+      "category": "corporate",
+      "content": {
+        "legal_name": "Общество с ограниченной ответственностью Микрокредитная депозитная организация ЛОЛС \"МОЛИЯ\"",
+        "bik": "350101878",
+        "inn": "120032526",
+        "correspondent_account": "20402972718781 в НБТ",
+        "head_office": {
+          "address": "Таджикистан, г. Душанбе, ул. Деххи боло 180",
+          "postal_code": "734026",
+          "working_hours": "8:00 - 17:00",
+          "break": "12:00 - 13:00",
+          "client_reception": "08:00 – 17:00",
+          "days_off": "Суббота и воскресенье",
+          "phone": "+992 (44) 610 00 55",
+          "email": "info@lolc.tj"
+        },
+        "call_center": {
+          "phone": "17 077 00 65",
+          "hours": "Пн-Пт: 08:00 - 17:00",
+          "weekend": "выходной"
+        },
+        "management_reception": {
+          "general_director": "Одинаев Хуршед Ниёзмухаммадович - Вторник с 10:00 до 12:00",
+          "deputy_director": "Мазбутов Гайрат Аюбжанович - Четверг с 10:00 до 12:00"
+        },
+        "compliance_email": "compliance@lolc.tj",
+        "nbt_hotline": "446001520"
+      }
+    },
+    {
+      "id": 7160,
+      "title": "Руководство",
+      "slug": "management",
+      "url": "https://lolcmoliya.tj/management/",
+      "date": "2026-02-26",
+      "modified": "2026-02-26",
+      "category": "corporate",
+      "content": {
+        "note": "Management team page - content rendered dynamically via Elementor. Contains photos and bios of executive team and board of directors."
+      }
+    },
+    {
+      "id": 6970,
+      "title": "Автокредит",
+      "slug": "lolc-promo",
+      "url": "https://lolcmoliya.tj/lolc-promo/",
+      "date": "2025-12-13",
+      "modified": "2026-02-19",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Автокредит",
+        "tagline": "быстро, надёжно, доступно",
+        "interest_rate": "от 2% ежемесячно",
+        "max_term": "до 36 месяцев",
+        "approval_time": "24 часа",
+        "amounts": {
+          "personal": "50,000-250,000 сомони",
+          "business": "до 500,000 сомони"
+        },
+        "down_payment": {
+          "electric_vehicles": "40%",
+          "gasoline_vehicles": "30%+"
+        },
+        "commission": "1%, не более 1,000 сомони",
+        "payment_type": "Аннуитетные платежи с досрочным погашением без штрафов",
+        "late_penalty": "0.5% в день от суммы просрочки",
+        "required_documents": ["Паспорт", "ИНН", "Заявка на кредит", "Подтверждение дохода (справка о зарплате, документы о доходах бизнеса, контракт с таксопарком)", "Документы об адресе"],
+        "features": ["Быстрое оформление (одобрение за 24 часа)", "Авто оформляется на имя клиента", "Только проверенные дилеры", "Гарантия качества", "Прозрачные условия без скрытых комиссий"],
+        "contact": {
+          "phone": "17 077 00 65",
+          "email": "info@lolc.tj",
+          "hours": "Пн-Пт 9:00-18:00"
+        },
+        "statistics": {
+          "clients": "15,000+",
+          "years_in_market": "10+",
+          "approval_rate": "98%",
+          "branches": "20+"
+        }
+      }
+    },
+    {
+      "id": 2891,
+      "title": "Кредит \"На ремонт жилья\"",
+      "slug": "for-home-renovation",
+      "url": "https://lolcmoliya.tj/for-home-renovation/",
+      "date": "2024-05-18",
+      "modified": "2025-04-23",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит \"На ремонт жилья\"",
+        "max_term": "до 36 месяцев",
+        "max_amount": "до 250,000 сомони",
+        "interest_rate": "28% - 36%",
+        "eligibility": "от 18 лет до 63 лет, имеющие стабильный ежемесячный доход, без текущей просроченной задолженности перед финансовыми учреждениями",
+        "required_documents": ["Заявка", "Паспорт", "ИНН", "Подтверждение ежемесячного дохода"],
+        "repayment_methods": ["Касса", "Приложение Fazo mobile", "Банкомат Paiwind"]
+      }
+    },
+    {
+      "id": 2903,
+      "title": "Кредит для малого и среднего бизнеса",
+      "slug": "business",
+      "url": "https://lolcmoliya.tj/business/",
+      "date": "2024-05-18",
+      "modified": "2025-04-23",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит для малого и среднего бизнеса",
+        "max_term": "до 36 месяцев",
+        "max_amount": "до 500 тыс. сомони",
+        "interest_rate": "от 24% до 30%",
+        "eligibility": "Для индивидуальных предпринимателей, имеющих зарегистрированный бизнес (патент/шаходанноме), регулярно приносящий доход. Для клиентов от 18 до 65 лет. Кредиты выдаются как для расширения бизнеса, так и для потребительских целей.",
+        "repayment_methods": ["Касса", "Фазо мобайл", "Банкомат Пайванд"]
+      }
+    },
+    {
+      "id": 2920,
+      "title": "Кредит от Фонда рефинансирования",
+      "slug": "refinancing",
+      "url": "https://lolcmoliya.tj/refinancing/",
+      "date": "2024-05-18",
+      "modified": "2025-04-23",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит от Фонда рефинансирования",
+        "max_term": "до 36 месяцев",
+        "max_amount": "до 250,000 тыс. сомони",
+        "interest_rate": "23% годовых",
+        "commission": "1%",
+        "features": ["Калькулятор кредита", "Форма заявки"]
+      }
+    },
+    {
+      "id": 2753,
+      "title": "Кредит \"Легкий\" (Осон)",
+      "slug": "easy",
+      "url": "https://lolcmoliya.tj/easy/",
+      "date": "2024-05-18",
+      "modified": "2025-05-22",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит \"Осон\"",
+        "max_term": "до 36 месяцев",
+        "max_amount": "до 15 тыс. сомони",
+        "interest_rate": "34% - 36% годовых",
+        "eligibility": "от 18 лет до 63 лет, имеющие стабильный денежный доход/заработную плату с отсутствием текущей просроченной задолженности по обязательствам перед финансово-кредитными учреждениями",
+        "required_documents": ["Заявка", "Паспорт", "ИНН", "Ежемесячный доход"],
+        "repayment_methods": ["Касса", "Фазо мобайл", "Банкомат Пайванд"]
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Осон+\"",
+      "slug": "easy-plus",
+      "url": "https://lolcmoliya.tj/easy-plus/",
+      "date": "2025-05-22",
+      "modified": "2025-05-22",
+      "category": "loan_product",
+      "content": {
+        "note": "Easy Plus loan product - enhanced version of Easy loan. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Предпринимательство\"",
+      "slug": "entrepreneurship",
+      "url": "https://lolcmoliya.tj/entrepreneurship/",
+      "date": "2025-05-22",
+      "modified": "2025-05-22",
+      "category": "loan_product",
+      "content": {
+        "note": "Entrepreneurship loan product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Зелёный\"",
+      "slug": "green",
+      "url": "https://lolcmoliya.tj/green/",
+      "date": "2025-05-22",
+      "modified": "2025-05-22",
+      "category": "loan_product",
+      "content": {
+        "note": "Green loan product - likely eco/energy-related financing. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Народные ремёсла и туризм\"",
+      "slug": "folk-crafts-and-tourism",
+      "url": "https://lolcmoliya.tj/folk-crafts-and-tourism/",
+      "date": "2025-05-28",
+      "modified": "2025-05-28",
+      "category": "loan_product",
+      "content": {
+        "note": "Folk crafts and tourism loan product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Ломбард\"",
+      "slug": "lombard",
+      "url": "https://lolcmoliya.tj/lombard/",
+      "date": "2025-06-04",
+      "modified": "2025-06-04",
+      "category": "loan_product",
+      "content": {
+        "note": "Lombard/pawnshop loan product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"Экспресс\"",
+      "slug": "express",
+      "url": "https://lolcmoliya.tj/express/",
+      "date": "2025-06-04",
+      "modified": "2025-06-04",
+      "category": "loan_product",
+      "content": {
+        "note": "Express loan product - quick loan offering. Content rendered dynamically."
+      }
+    },
+    {
+      "id": 2857,
+      "title": "Кредит \"Сабз\"",
+      "slug": "sabz",
+      "url": "https://lolcmoliya.tj/sabz/",
+      "date": "2024-05-18",
+      "modified": "2025-06-04",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит \"Сабз\"",
+        "max_term": "до 36 месяцев",
+        "max_amount": "до 50 тыс. сомони",
+        "interest_rate": "до 30%",
+        "eligibility": "от 18 лет до 63 лет, имеющие стабильный денежный доход/заработную плату с отсутствием текущей просроченной задолженности",
+        "required_documents": ["Заявка", "Все подтверждающие документы предприятия", "Паспорт ИНН Директор", "Баланс прибылей и убытков", "Движение денежных средств на счете", "Залог", "Другие"],
+        "repayment_methods": ["Касса", "Фазо мобайл", "Банкомат Паивад"]
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит \"На необходимые нужды\"",
+      "slug": "standard",
+      "url": "https://lolcmoliya.tj/standard/",
+      "date": "2024-05-18",
+      "modified": "2025-04-23",
+      "category": "loan_product",
+      "content": {
+        "product_name": "Кредит \"На необходимые нужды\"",
+        "note": "Standard consumer loan product. Content rendered dynamically via Elementor."
+      }
+    },
+    {
+      "id": null,
+      "title": "Кредит для юридических лиц",
+      "slug": "legal_entities",
+      "url": "https://lolcmoliya.tj/legal_entities/",
+      "date": "2025-05-28",
+      "modified": "2025-05-28",
+      "category": "loan_product",
+      "content": {
+        "note": "Legal entities loan product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": 2541,
+      "title": "Депозит для юридических лиц (USD)",
+      "slug": "deposit-usd",
+      "url": "https://lolcmoliya.tj/deposit-usd/",
+      "date": "2024-05-13",
+      "modified": "2024-05-26",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Депозит для юридических лиц (USD)",
+        "type": "Срочный вклад без пополнения",
+        "min_amount": "10,000 USD",
+        "max_amount": "1,000,000 USD",
+        "term": "от 3 до 36 месяцев",
+        "interest_rate": "от 1% до 5% годовых",
+        "eligibility": "Зарегистрированные юридические лица, осуществляющие деятельность в Таджикистане",
+        "required_documents": ["Учредительные документы", "Свидетельство о государственной регистрации"]
+      }
+    },
+    {
+      "id": 2539,
+      "title": "Депозит для юридических лиц (TJS)",
+      "slug": "deposit-tjs",
+      "url": "https://lolcmoliya.tj/deposit-tjs/",
+      "date": "2024-05-13",
+      "modified": "2025-12-12",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Депозит для юридических лиц (TJS)",
+        "type": "Срочный вклад",
+        "min_amount": "50,000 сомони",
+        "term": "от 6 месяцев",
+        "interest_rate": "до 16% годовых",
+        "eligibility": "Зарегистрированные юридические лица",
+        "required_documents": ["Учредительные документы", "Свидетельство о государственной регистрации"]
+      }
+    },
+    {
+      "id": 2534,
+      "title": "Сберегательный \"Захира\"",
+      "slug": "zakhira",
+      "url": "https://lolcmoliya.tj/zakhira/",
+      "date": "2024-05-13",
+      "modified": "2025-12-12",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Сберегательный \"Захира\"",
+        "min_term": "от 1 дня / 5 месяцев",
+        "min_amount": "5 сомони",
+        "interest_rate": "8% годовых",
+        "replenishment": "Допускается пополнение в течение срока вклада",
+        "required_documents": ["Заявление на открытие счета", "Паспорт", "ИНН", "Для иностранных граждан: документ о пребывании"]
+      }
+    },
+    {
+      "id": 2530,
+      "title": "Накопительный TJS",
+      "slug": "cumulative",
+      "url": "https://lolcmoliya.tj/cumulative/",
+      "date": "2024-05-13",
+      "modified": "2024-06-18",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Накопительный TJS",
+        "min_term": "от 3 месяцев",
+        "min_amount": "от 100 сомони",
+        "interest_rate": "до 19% годовых",
+        "replenishment": "Допускается",
+        "required_documents": ["Заявление", "Паспорт", "ИНН"]
+      }
+    },
+    {
+      "id": 5030,
+      "title": "Накопительный RUB",
+      "slug": "cumulative-rub",
+      "url": "https://lolcmoliya.tj/cumulative-rub/",
+      "date": "2024-06-18",
+      "modified": "2024-08-05",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Накопительный RUB",
+        "min_term": "от 3 до 60 месяцев",
+        "min_amount": "1,000 рублей",
+        "interest_rate": "до 9% годовых",
+        "eligibility": "Физические лица",
+        "required_documents": ["Заявление", "Паспорт", "ИНН"]
+      }
+    },
+    {
+      "id": null,
+      "title": "Накопительный USD",
+      "slug": "cumulative-usd",
+      "url": "https://lolcmoliya.tj/cumulative-usd/",
+      "date": "2024-05-26",
+      "modified": "2024-05-26",
+      "category": "deposit_product",
+      "content": {
+        "note": "Cumulative USD deposit product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": 2524,
+      "title": "Успешный мигрант",
+      "slug": "migrant",
+      "url": "https://lolcmoliya.tj/migrant/",
+      "date": "2024-05-13",
+      "modified": "2024-05-26",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Успешный мигрант",
+        "min_term": "от 3 месяцев",
+        "min_amount": "500 сомони",
+        "max_amount": "500,000 сомони",
+        "interest_rate": "19% годовых",
+        "eligibility": "Граждане РТ и иностранные граждане, включая самозанятых",
+        "special_feature": "Возможность получения кредита по сниженной ставке (2-5%) под обеспечение депозита",
+        "required_documents": ["Заявление", "Паспорт", "ИНН", "Документ о пребывании (для иностранцев)"]
+      }
+    },
+    {
+      "id": 2498,
+      "title": "Акционный депозит \"Успех\"",
+      "slug": "success",
+      "url": "https://lolcmoliya.tj/success/",
+      "date": "2024-05-13",
+      "modified": "2025-12-12",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Акционный депозит \"Успех\"",
+        "term": "от 12 до 24 месяцев",
+        "min_amount": "3,000 сомони",
+        "interest_rate": "17% годовых"
+      }
+    },
+    {
+      "id": null,
+      "title": "Детский депозит",
+      "slug": "childrens",
+      "url": "https://lolcmoliya.tj/childrens/",
+      "date": "2025-12-12",
+      "modified": "2025-12-12",
+      "category": "deposit_product",
+      "content": {
+        "product_name": "Детский депозит",
+        "interest_rate": "19% годовых (from deposit form data)",
+        "note": "Children's deposit product. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "MCard",
+      "slug": "mcard",
+      "url": "https://lolcmoliya.tj/mcard/",
+      "date": "2025-11-21",
+      "modified": "2025-11-21",
+      "category": "card_product",
+      "content": {
+        "note": "MCard banking card product page. Content rendered dynamically."
+      }
+    },
+    {
+      "id": 2317,
+      "title": "Именная карта \"Наши клиенты\"",
+      "slug": "our-clients",
+      "url": "https://lolcmoliya.tj/our-clients/",
+      "date": "2024-05-13",
+      "modified": "2024-05-18",
+      "category": "card_product",
+      "content": {
+        "product_name": "Именная карта \"Наши клиенты\"",
+        "card_term": "36 месяцев (карта действительна 5 лет)",
+        "currency": "Сомони",
+        "maintenance": "Бесплатное",
+        "card_opening_fee": "20 сомони",
+        "card_type": "КОРТИ МИЛЛИ",
+        "features": ["SMS-банкинг", "Широкая сеть приема по республике", "Минимальные тарифы на снятие наличных", "Проведение финансовых операций лично и дистанционно в Таджикистане и за границей"],
+        "required_documents": ["Паспорт клиента"],
+        "top_up_methods": ["Касса банка", "Платежные терминалы", "Электронные кошельки", "С других карт"],
+        "limits": {
+          "daily_atm": "до 100,000 TJS",
+          "daily_cashier": "до 100,000 TJS",
+          "transfer_cashier": "без лимитов",
+          "mobile_app_daily": "3,000 TJS"
+        },
+        "contact": {"email": "info@lolc.tj", "phone": "44 610 00 55"}
+      }
+    },
+    {
+      "id": 2318,
+      "title": "Карта \"Зарплатный проект\"",
+      "slug": "salary-project",
+      "url": "https://lolcmoliya.tj/salary-project/",
+      "date": "2024-05-13",
+      "modified": "2024-05-18",
+      "category": "card_product",
+      "content": {
+        "product_name": "Карта \"Зарплатный проект\"",
+        "card_term": "60 месяцев",
+        "currency": "Сомони",
+        "maintenance": "Бесплатное",
+        "features": ["Оптимизация и упрощение работы бухгалтерии", "Оперативное зачисление день в день", "Минимизация расходов на оплату труда кассиров", "Полная конфиденциальность информации о зарплате", "Простота выплат командировочных, социальных дотаций", "Возможность выбора тарифа", "Кредитные предложения для сотрудников"],
+        "required_documents": ["Заявление от предприятия", "Приказы руководства", "Заявление сотрудников", "Копии паспортов"],
+        "top_up_methods": ["Касса банка", "Платежные терминалы", "Электронные кошельки", "С других карт"],
+        "limits": {
+          "daily_atm": "до 100,000 TJS",
+          "daily_cashier": "до 100,000 TJS",
+          "transfer_cashier": "без лимитов",
+          "mobile_app_daily": "3,000 TJS"
+        },
+        "contact": {"email": "info@lolc.tj", "phone": "44 610 00 55"}
+      }
+    },
+    {
+      "id": 5331,
+      "title": "Переводы",
+      "slug": "perevody",
+      "url": "https://lolcmoliya.tj/perevody/",
+      "date": "2024-10-25",
+      "modified": "2025-04-17",
+      "category": "service",
+      "content": {
+        "service_name": "Переводы",
+        "description": "Переводы в иностранной валюте и сомони. Получайте и переводите деньги по всему Таджикистану и за рубежом.",
+        "currencies": ["TJS", "USD", "EUR"],
+        "methods": ["Онлайн", "В офисе"],
+        "speed": "Мгновенные",
+        "features": ["Добавляйте карты партнёрских банков России и переводите в ЛОЛС «МОЛИЯ»", "Мгновенная отправка — даже ночью и в выходные", "Надёжные системы защиты данных и безопасности каждого перевода"],
+        "mobile_app": "Moliya Pay — получайте переводы через мобильное приложение без посещения отделения",
+        "partners": ["MT ONE", "MT ON", "MT"]
+      }
+    },
+    {
+      "id": 5529,
+      "title": "Фонд страхования депозитов и сбережений Таджикистана",
+      "slug": "fond-strahovanija",
+      "url": "https://lolcmoliya.tj/fond-strahovanija/",
+      "date": "2025-01-10",
+      "modified": "2025-12-17",
+      "category": "legal",
+      "content": {
+        "title": "Фонд страхования депозитов и сбережений Таджикистана",
+        "description": "МДО LOLC Молия является равноправным членом Фонда страхования депозитов и сбережений Таджикистана.",
+        "fund_contacts": {
+          "address": "Республика Таджикистан, 734025, г. Душанбе, ул. Маяковского 77/2",
+          "phone": "+992 44 600-32-45",
+          "website": "idif.tj",
+          "email": "info@idif.tj"
+        }
+      }
+    },
+    {
+      "id": 4664,
+      "title": "Права и защита клиента",
+      "slug": "client-rights-and-protection",
+      "url": "https://lolcmoliya.tj/client-rights-and-protection/",
+      "date": "2024-06-05",
+      "modified": "2024-06-05",
+      "category": "legal",
+      "content": {
+        "description": "ООО МДО ЛОЛС «МОЛИЯ» постоянно стремится к повышению качества обслуживания, демонстрируя высокий клиентский опыт и оперативно реагируя на запросы клиентов.",
+        "commitments": ["Корректное предоставление информации о продуктах и услугах", "Меры по предотвращению чрезмерной задолженности", "Защита конфиденциальных данных клиентов", "Построение долгосрочных взаимовыгодных отношений"],
+        "contact_channels": {
+          "phone": "(+992) 44 610 0055",
+          "email": "info@lolc.tj",
+          "nbt_hotline": "(+992) 44 600 15 20"
+        }
+      }
+    },
+    {
+      "id": 2731,
+      "title": "Политика конфиденциальности",
+      "slug": "privacy",
+      "url": "https://lolcmoliya.tj/privacy/",
+      "date": "2024-05-16",
+      "modified": "2024-06-05",
+      "category": "legal",
+      "content": {
+        "title": "Политика конфиденциальности",
+        "legal_basis": "Закон РТ «О защите персональных данных» (№ 561 от 2 августа 2018)",
+        "sections": [
+          "Общие положения — защита прав и свобод при обработке данных",
+          "Определения терминов — автоматизированная обработка, блокировка, анонимизация и др.",
+          "Права и обязанности организации — получение достоверной информации, определение мер безопасности",
+          "Права субъекта данных — получение информации, запрос на исправление, возражение против обработки",
+          "Обрабатываемые данные — ФИО, email, телефон, анонимизированные данные посетителей через cookies",
+          "Принципы обработки — законность, ограниченность целями, точность, ограниченное хранение",
+          "Цели обработки — коммуникация, исполнение договоров, доступ к услугам, уведомления",
+          "Правовые основания — закон, организационные документы, договоры, явное согласие",
+          "Меры безопасности — правовые, организационные и технические средства защиты"
+        ]
+      }
+    },
+    {
+      "id": null,
+      "title": "Публичная оферта",
+      "slug": "public-offer",
+      "url": "https://lolcmoliya.tj/public-offer/",
+      "date": "2025-12-02",
+      "modified": "2025-12-02",
+      "category": "legal",
+      "content": {
+        "note": "Public offer agreement. Content rendered dynamically via Elementor."
+      }
+    },
+    {
+      "id": 4979,
+      "title": "Учредительные документы",
+      "slug": "constituent-documents",
+      "url": "https://lolcmoliya.tj/constituent-documents/",
+      "date": "2024-06-10",
+      "modified": "2024-06-10",
+      "category": "legal",
+      "content": {
+        "description": "Принципы открытости и прозрачности во всех сферах деятельности. Доступ к юридическим и руководящим документам, описывающим организационную структуру, цели и деятельность."
+      }
+    },
+    {
+      "id": 3662,
+      "title": "Финансовые отчеты",
+      "slug": "financial-reports",
+      "url": "https://lolcmoliya.tj/financial-reports/",
+      "date": "2024-05-20",
+      "modified": "2025-06-12",
+      "category": "legal",
+      "content": {
+        "title": "Финансовые отчеты",
+        "available_reports": [
+          "Аудиторский отчет за 31.12.22 (тадж./англ.)",
+          "Аудиторский отчет за 31.12.23 (тадж.)",
+          "Аудиторский отчет за 31.12.24 (тадж./англ.)"
+        ],
+        "report_years": ["2022", "2023", "2024", "2025", "2026"]
+      }
+    },
+    {
+      "id": 5197,
+      "title": "Вакансия",
+      "slug": "vakansija",
+      "url": "https://lolcmoliya.tj/vakansija/",
+      "date": "2024-10-22",
+      "modified": "2024-10-25",
+      "category": "corporate",
+      "content": {
+        "heading": "Люди — наша надежная инвестиция в будущее",
+        "values": [
+          {"title": "Работа в команде", "description": "Поддержка, уважение и взаимное развитие. Забота о сотрудниках как о личностях."},
+          {"title": "Развитие", "description": "Профессионализация управления через постоянное повышение компетенций сотрудников."},
+          {"title": "Лидерство", "description": "Активное вовлечение сотрудников в процессы управления, делегирование полномочий."},
+          {"title": "Открытость", "description": "Прозрачность с внутренними и внешними клиентами, создание благоприятных условий работы."}
+        ],
+        "current_vacancy": {
+          "position": "Специалист мобильного банковского приложения",
+          "location": "Душанбе",
+          "summary": "Управление, оптимизация и поддержка мобильного банковского приложения",
+          "responsibilities": ["Управление приложением", "Поддержка пользователей", "Безопасность и соответствие", "Улучшение функций и интеграции", "Управление вендорами и партнерами", "Обеспечение качества", "Поддержка корбанковской системы", "Анализ данных и отчетность"],
+          "qualifications": "Бакалавр в области Computer Science, IT, Business Administration; 2+ года опыта; Навыки межличностного общения; Ориентация на решение проблем"
+        }
+      }
+    },
+    {
+      "id": 6438,
+      "title": "HR form",
+      "slug": "hr-form",
+      "url": "https://lolcmoliya.tj/hr-form/",
+      "date": "2025-07-17",
+      "modified": "2025-10-30",
+      "category": "form",
+      "content": {
+        "description": "Форма для трудоустройства. Приглашение «построить карьеру с LOLC».",
+        "form_fields": ["ФИО", "Email", "Телефон", "Адрес (улица, квартира, город, регион, почтовый индекс, страна)", "Дополнительная информация"]
+      }
+    },
+    {
+      "id": 5753,
+      "title": "Deposit form",
+      "slug": "deposit-form",
+      "url": "https://lolcmoliya.tj/deposit-form/",
+      "date": "2025-02-24",
+      "modified": "2025-02-24",
+      "category": "form",
+      "content": {
+        "description": "Форма заявки на депозит",
+        "form_fields": ["Имя", "Фамилия", "Телефон (+992)", "Город (Душанбе, Худжанд, Бохтар, Вахдат, Гиссар, Турсунзода, Мимнободонд, Кубодиён)", "Улица", "Тип депозита (Срочный «Муваффақият» 20%, Сберегательный «Захира» 19%, Детский 19%)", "Сумма (мин. 1,000 - макс. 5,000,000)", "Срок в месяцах (1-46)", "Источник информации (Facebook, Instagram, Yandex, Google, Telegram, Другое)"]
+      }
+    },
+    {
+      "id": 5736,
+      "title": "Loan form",
+      "slug": "loan-form",
+      "url": "https://lolcmoliya.tj/loan-form/",
+      "date": "2025-02-22",
+      "modified": "2025-02-22",
+      "category": "form",
+      "content": {
+        "description": "Форма заявки на кредит. «Заполните все данные, чтобы МДО LOLC Молия рассмотрела Вашу кредитную заявку.»",
+        "form_fields": ["Имя", "Фамилия", "Телефон", "Город (9 городов)", "Адрес", "Тип кредита (Быстрый кредит, Бизнес кредит, Потребительский кредит)", "Сумма (1,000-5,000,000)", "Срок в месяцах (1-46)", "Источник (Facebook, Instagram, Yandex, Google, Telegram, Наружная реклама, Радио, Другое)"]
+      }
+    },
+    {
+      "id": 6024,
+      "title": "Форма для КЭ",
+      "slug": "btl-form",
+      "url": "https://lolcmoliya.tj/btl-form/",
+      "date": "2025-04-17",
+      "modified": "2025-06-30",
+      "category": "form",
+      "content": {
+        "description": "Форма BTL-акции",
+        "form_fields": ["ИФО (имя)", "Интересы клиента (Кредит, Депозит, Карта, Переводы, Мобильное приложение)", "Телефон", "Филиал (Рудаки, Шахритус, Хисор, Бохтар, Вахдат, Турсунзода, Шохмансур, И. Сомони)", "Кредитный эксперт (список сотрудников)"]
+      }
+    },
+    {
+      "id": null,
+      "title": "Контакты",
+      "slug": "contact",
+      "url": "https://lolcmoliya.tj/contact/",
+      "date": "2025-02-24",
+      "modified": "2025-02-24",
+      "category": "corporate",
+      "content": {
+        "note": "Contact page with map and contact information. Content rendered dynamically."
+      }
+    },
+    {
+      "id": null,
+      "title": "Филиалы",
+      "slug": "branches",
+      "url": "https://lolcmoliya.tj/branches/",
+      "date": "2026-01-10",
+      "modified": "2026-01-10",
+      "category": "corporate",
+      "content": {
+        "note": "Branch listing page with addresses, phones, and working hours for 12+ branches. Content rendered dynamically."
+      }
+    },
+    {
+      "id": 5161,
+      "title": "Корзина",
+      "slug": "cart",
+      "url": "https://lolcmoliya.tj/cart/",
+      "date": "2024-08-05",
+      "modified": "2024-08-05",
+      "category": "woocommerce",
+      "content": {"note": "WooCommerce shopping cart page"}
+    },
+    {
+      "id": 5160,
+      "title": "Магазин",
+      "slug": "shop",
+      "url": "https://lolcmoliya.tj/shop/",
+      "date": "2024-08-05",
+      "modified": "2024-08-05",
+      "category": "woocommerce",
+      "content": {"note": "WooCommerce shop listing page"}
+    },
+    {
+      "id": null,
+      "title": "Мой аккаунт",
+      "slug": "my-account",
+      "url": "https://lolcmoliya.tj/my-account/",
+      "date": "2024-08-05",
+      "modified": "2024-08-05",
+      "category": "woocommerce",
+      "content": {"note": "WooCommerce customer account page"}
+    },
+    {
+      "id": null,
+      "title": "Оформление заказа",
+      "slug": "checkout",
+      "url": "https://lolcmoliya.tj/checkout/",
+      "date": "2024-08-05",
+      "modified": "2024-08-05",
+      "category": "woocommerce",
+      "content": {"note": "WooCommerce checkout page"}
+    }
+  ]
+}

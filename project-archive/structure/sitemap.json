@@ -1,0 +1,467 @@
+{
+  "generated": "2026-03-18",
+  "source": "https://lolcmoliya.tj/",
+  "pages": [
+    {
+      "url": "https://lolcmoliya.tj/",
+      "slug": "/",
+      "title": "Главная страница (Home)",
+      "lastModified": "2026-03-12T11:57:14+00:00",
+      "type": "page",
+      "category": "main"
+    },
+    {
+      "url": "https://lolcmoliya.tj/about/",
+      "slug": "/about/",
+      "title": "О Компании (About Company)",
+      "lastModified": "2026-03-03T04:08:23+00:00",
+      "type": "page",
+      "category": "about"
+    },
+    {
+      "url": "https://lolcmoliya.tj/management/",
+      "slug": "/management/",
+      "title": "Менеджмент (Management)",
+      "lastModified": "2026-02-26T10:53:49+00:00",
+      "type": "page",
+      "category": "about"
+    },
+    {
+      "url": "https://lolcmoliya.tj/branches/",
+      "slug": "/branches/",
+      "title": "Филиальная сеть (Branch Network)",
+      "lastModified": "2026-01-10T12:02:40+00:00",
+      "type": "page",
+      "category": "about"
+    },
+    {
+      "url": "https://lolcmoliya.tj/contact/",
+      "slug": "/contact/",
+      "title": "Контакты (Contact)",
+      "lastModified": "2025-02-24T10:40:23+00:00",
+      "type": "page",
+      "category": "about"
+    },
+    {
+      "url": "https://lolcmoliya.tj/vakansija/",
+      "slug": "/vakansija/",
+      "title": "Вакансии (Vacancies)",
+      "lastModified": "2024-10-25T11:16:44+00:00",
+      "type": "page",
+      "category": "about"
+    },
+    {
+      "url": "https://lolcmoliya.tj/standard/",
+      "slug": "/standard/",
+      "title": "Кредит на необходимые нужды (Standard Loan)",
+      "lastModified": "2025-04-23T04:57:04+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/for-home-renovation/",
+      "slug": "/for-home-renovation/",
+      "title": "Кредит на ремонт жилья (Home Renovation Loan)",
+      "lastModified": "2025-04-23T05:00:12+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/business/",
+      "slug": "/business/",
+      "title": "Кредит для малого и среднего бизнеса (SME Business Loan)",
+      "lastModified": "2025-04-23T05:09:01+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/refinancing/",
+      "slug": "/refinancing/",
+      "title": "Кредит от Фонда рефинансирования (Refinancing Fund Loan)",
+      "lastModified": "2025-04-23T05:14:44+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/easy-plus/",
+      "slug": "/easy-plus/",
+      "title": "Easy Plus (Кредит Easy Plus)",
+      "lastModified": "2025-05-22T03:58:40+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/easy/",
+      "slug": "/easy/",
+      "title": "Easy (Кредит Easy)",
+      "lastModified": "2025-05-22T04:00:23+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/entrepreneurship/",
+      "slug": "/entrepreneurship/",
+      "title": "Предпринимательство (Entrepreneurship Loan)",
+      "lastModified": "2025-05-22T04:01:55+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/green/",
+      "slug": "/green/",
+      "title": "Зелёный кредит (Green Loan)",
+      "lastModified": "2025-05-22T04:37:24+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/legal_entities/",
+      "slug": "/legal_entities/",
+      "title": "Юридические лица (Legal Entities Loan)",
+      "lastModified": "2025-05-28T04:17:31+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/folk-crafts-and-tourism/",
+      "slug": "/folk-crafts-and-tourism/",
+      "title": "Народные промыслы и туризм (Folk Crafts and Tourism Loan)",
+      "lastModified": "2025-05-28T05:11:19+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/lombard/",
+      "slug": "/lombard/",
+      "title": "Ломбард (Pawn Loan)",
+      "lastModified": "2025-06-04T11:13:05+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/express/",
+      "slug": "/express/",
+      "title": "Экспресс кредит (Express Loan)",
+      "lastModified": "2025-06-04T11:13:23+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/sabz/",
+      "slug": "/sabz/",
+      "title": "Сабз (Sabz Loan)",
+      "lastModified": "2025-06-04T11:24:14+00:00",
+      "type": "page",
+      "category": "loans"
+    },
+    {
+      "url": "https://lolcmoliya.tj/deposit-tjs/",
+      "slug": "/deposit-tjs/",
+      "title": "Депозит TJS (Deposit in Somoni)",
+      "lastModified": "2025-12-12T09:54:23+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/deposit-usd/",
+      "slug": "/deposit-usd/",
+      "title": "Депозит USD (Deposit in USD)",
+      "lastModified": "2024-05-26T13:14:18+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/cumulative/",
+      "slug": "/cumulative/",
+      "title": "Накопительный (Cumulative Deposit TJS)",
+      "lastModified": "2024-06-18T11:39:55+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/cumulative-usd/",
+      "slug": "/cumulative-usd/",
+      "title": "Накопительный USD (Cumulative Deposit USD)",
+      "lastModified": "2024-05-26T13:23:35+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/cumulative-rub/",
+      "slug": "/cumulative-rub/",
+      "title": "Накопительный RUB (Cumulative Deposit RUB)",
+      "lastModified": "2024-08-05T13:41:18+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/childrens/",
+      "slug": "/childrens/",
+      "title": "Детский депозит (Children's Deposit)",
+      "lastModified": "2025-12-12T09:34:50+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/success/",
+      "slug": "/success/",
+      "title": "Успех (Success Deposit)",
+      "lastModified": "2025-12-12T09:32:26+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/zakhira/",
+      "slug": "/zakhira/",
+      "title": "Захира (Zakhira Deposit)",
+      "lastModified": "2025-12-12T09:57:01+00:00",
+      "type": "page",
+      "category": "deposits"
+    },
+    {
+      "url": "https://lolcmoliya.tj/perevody/",
+      "slug": "/perevody/",
+      "title": "Переводы (Money Transfers)",
+      "lastModified": "2025-04-17T14:47:05+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/migrant/",
+      "slug": "/migrant/",
+      "title": "Мигрант (Migrant Services)",
+      "lastModified": "2024-05-26T13:32:16+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/mcard/",
+      "slug": "/mcard/",
+      "title": "MCard (Банковская карта)",
+      "lastModified": "2025-11-21T06:48:06+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/salary-project/",
+      "slug": "/salary-project/",
+      "title": "Зарплатный проект (Salary Project)",
+      "lastModified": "2024-05-18T13:24:17+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/our-clients/",
+      "slug": "/our-clients/",
+      "title": "Наши клиенты (Our Clients)",
+      "lastModified": "2024-05-18T13:24:05+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/fond-strahovanija/",
+      "slug": "/fond-strahovanija/",
+      "title": "Фонд страхования (Insurance Fund)",
+      "lastModified": "2025-12-17T17:06:46+00:00",
+      "type": "page",
+      "category": "services"
+    },
+    {
+      "url": "https://lolcmoliya.tj/loan-form/",
+      "slug": "/loan-form/",
+      "title": "Заявка на кредит (Loan Application Form)",
+      "lastModified": "2025-02-22T18:06:43+00:00",
+      "type": "page",
+      "category": "forms"
+    },
+    {
+      "url": "https://lolcmoliya.tj/deposit-form/",
+      "slug": "/deposit-form/",
+      "title": "Заявка на депозит (Deposit Application Form)",
+      "lastModified": "2025-02-24T05:32:42+00:00",
+      "type": "page",
+      "category": "forms"
+    },
+    {
+      "url": "https://lolcmoliya.tj/btl-form/",
+      "slug": "/btl-form/",
+      "title": "BTL Форма (BTL Form)",
+      "lastModified": "2025-06-30T07:52:26+00:00",
+      "type": "page",
+      "category": "forms"
+    },
+    {
+      "url": "https://lolcmoliya.tj/hr-form/",
+      "slug": "/hr-form/",
+      "title": "HR Форма (HR Application Form)",
+      "lastModified": "2025-10-30T08:25:55+00:00",
+      "type": "page",
+      "category": "forms"
+    },
+    {
+      "url": "https://lolcmoliya.tj/financial-reports/",
+      "slug": "/financial-reports/",
+      "title": "Финансовая отчётность (Financial Reports)",
+      "lastModified": "2025-06-12T04:42:49+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/constituent-documents/",
+      "slug": "/constituent-documents/",
+      "title": "Учредительные документы (Constituent Documents)",
+      "lastModified": "2024-06-10T13:12:03+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/client-rights-and-protection/",
+      "slug": "/client-rights-and-protection/",
+      "title": "Права и защита клиентов (Client Rights & Protection)",
+      "lastModified": "2024-06-05T14:57:18+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/privacy/",
+      "slug": "/privacy/",
+      "title": "Политика конфиденциальности (Privacy Policy)",
+      "lastModified": "2024-06-05T16:28:49+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/public-offer/",
+      "slug": "/public-offer/",
+      "title": "Публичная оферта (Public Offer)",
+      "lastModified": "2025-12-02T12:29:05+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/details/",
+      "slug": "/details/",
+      "title": "Реквизиты (Bank Details)",
+      "lastModified": "2024-06-05T17:22:41+00:00",
+      "type": "page",
+      "category": "legal"
+    },
+    {
+      "url": "https://lolcmoliya.tj/lolc-promo/",
+      "slug": "/lolc-promo/",
+      "title": "LOLC Промо (Promotions)",
+      "lastModified": "2026-02-19T11:21:35+00:00",
+      "type": "page",
+      "category": "marketing"
+    },
+    {
+      "url": "https://lolcmoliya.tj/my-account/",
+      "slug": "/my-account/",
+      "title": "Мой аккаунт (My Account)",
+      "lastModified": "2024-08-05T12:04:24+00:00",
+      "type": "page",
+      "category": "ecommerce"
+    },
+    {
+      "url": "https://lolcmoliya.tj/checkout/",
+      "slug": "/checkout/",
+      "title": "Оформление заказа (Checkout)",
+      "lastModified": "2024-08-05T12:04:24+00:00",
+      "type": "page",
+      "category": "ecommerce"
+    },
+    {
+      "url": "https://lolcmoliya.tj/cart/",
+      "slug": "/cart/",
+      "title": "Корзина (Cart)",
+      "lastModified": "2024-08-05T12:04:24+00:00",
+      "type": "page",
+      "category": "ecommerce"
+    },
+    {
+      "url": "https://lolcmoliya.tj/shop/",
+      "slug": "/shop/",
+      "title": "Магазин (Shop)",
+      "lastModified": "2024-08-05T12:04:24+00:00",
+      "type": "page",
+      "category": "ecommerce"
+    }
+  ],
+  "posts": [
+    {
+      "url": "https://lolcmoliya.tj/otkrytie-novyh/",
+      "slug": "/otkrytie-novyh/",
+      "title": "Открытие новых (Opening New Branches)",
+      "lastModified": "2025-01-23T12:31:38+00:00",
+      "type": "post",
+      "category": "news"
+    },
+    {
+      "url": "https://lolcmoliya.tj/lolc-stala-uchastnikom-sistemy-zashhity-dep-2/",
+      "slug": "/lolc-stala-uchastnikom-sistemy-zashhity-dep-2/",
+      "title": "LOLC стала участником системы защиты депозитов (LOLC Joined Deposit Protection System)",
+      "lastModified": "2025-01-23T12:32:53+00:00",
+      "type": "post",
+      "category": "news"
+    },
+    {
+      "url": "https://lolcmoliya.tj/lolc-moliya-otmechaet-prazdnik-vesni-navruz/",
+      "slug": "/lolc-moliya-otmechaet-prazdnik-vesni-navruz/",
+      "title": "LOLC Молия отмечает праздник весны Навруз (LOLC Celebrates Navruz)",
+      "lastModified": "2025-03-24T06:55:19+00:00",
+      "type": "post",
+      "category": "news"
+    },
+    {
+      "url": "https://lolcmoliya.tj/den-zashiti-potrebiteley/",
+      "slug": "/den-zashiti-potrebiteley/",
+      "title": "День защиты потребителей (Consumer Protection Day)",
+      "lastModified": "2025-04-05T18:15:21+00:00",
+      "type": "post",
+      "category": "news"
+    },
+    {
+      "url": "https://lolcmoliya.tj/%d0%be%d1%82%d0%ba%d1%80%d1%8b%d1%82%d0%b8%d0%b5-%d1%84%d0%b8%d0%bb%d0%b8%d0%b0%d0%bb%d0%b0-%d1%85%d1%83%d0%b4%d0%b6%d0%b0%d0%bd%d0%b4/",
+      "slug": "/открытие-филиала-худжанд/",
+      "title": "Открытие филиала Худжанд (Opening of Khujand Branch)",
+      "lastModified": "2025-09-10T04:20:19+00:00",
+      "type": "post",
+      "category": "news"
+    },
+    {
+      "url": "https://lolcmoliya.tj/%d0%bc%d1%83%d2%b3%d0%be%d2%b7%d0%b8%d1%80-%d0%b4%d0%b5%d0%bf%d0%be%d0%b7%d0%b8%d1%82-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d0%ba%d0%be%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d1%80%d0%be/",
+      "slug": "/муғоҗир-депозит-для-накопления-и-ро/",
+      "title": "Муғоҷир - Депозит для накопления и роста (Migrant Deposit for Savings and Growth)",
+      "lastModified": "2025-09-10T14:18:48+00:00",
+      "type": "post",
+      "category": "news"
+    }
+  ],
+  "categories": [
+    {
+      "url": "https://lolcmoliya.tj/category/news/",
+      "name": "news",
+      "lastModified": "2025-09-10T14:18:48+00:00"
+    }
+  ],
+  "tags": [
+    {
+      "url": "https://lolcmoliya.tj/tag/navruz2025/",
+      "name": "navruz2025"
+    },
+    {
+      "url": "https://lolcmoliya.tj/tag/%d0%b4%d0%b5%d0%bd%d1%8c-%d0%b7%d0%b0%d1%89%d0%b8%d1%82%d1%8b-%d0%bf%d0%be%d1%82%d1%80%d0%b5%d0%b1%d0%b8%d1%82%d0%b5%d0%bb%d0%b5%d0%b9/",
+      "name": "день-защиты-потребителей"
+    },
+    {
+      "url": "https://lolcmoliya.tj/tag/%d0%be%d1%82%d0%ba%d1%80%d1%8b%d1%82%d0%b8%d0%b5-%d1%84%d0%b8%d0%bb%d0%b8%d0%b0%d0%bb%d0%b0-%d1%85%d1%83%d0%b4%d0%b6%d0%b0%d0%bd%d0%b4/",
+      "name": "открытие-филиала-худжанд"
+    }
+  ],
+  "authors": [
+    {
+      "url": "https://lolcmoliya.tj/author/fazo-s/",
+      "name": "fazo-s"
+    }
+  ]
+}

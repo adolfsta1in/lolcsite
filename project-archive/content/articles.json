@@ -1,0 +1,63 @@
+{
+  "site": "lolcmoliya.tj",
+  "category": "Новости компании",
+  "category_id": 5,
+  "total_posts": 6,
+  "extracted_date": "2026-03-19",
+  "posts": [
+    {
+      "title": "Мухӯрири Муваффақ – депозит для накопления и роста сбережений",
+      "url": "https://lolcmoliya.tj/%d0%bc%d1%83%d2%b3%d0%be%d2%b7%d0%b8%d1%80-%d0%b4%d0%b5%d0%bf%d0%be%d0%b7%d0%b8%d1%82-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d0%ba%d0%be%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d1%80%d0%be/",
+      "date": "2025-09-10",
+      "modified": "2025-09-10",
+      "content": "Статья о сберегательном депозитном продукте с процентными ставками 19-20% годовых. Подчёркивается, что «даже небольшие суммы постепенно формируют сбережения и приносят стабильную прибыль». Рассчитан на семьи, получающие переводы из-за рубежа и стремящиеся к финансовой стабильности.",
+      "image": "https://lolcmoliya.tj/wp-content/uploads/2025/09/Безымянный-3-1.webp",
+      "image_alt": "image deposit remittence"
+    },
+    {
+      "title": "Открытие филиала Худжанд",
+      "url": "https://lolcmoliya.tj/%d0%be%d1%82%d0%ba%d1%80%d1%8b%d1%82%d0%b8%d0%b5-%d1%84%d0%b8%d0%bb%d0%b8%d0%b0%d0%bb%d0%b0-%d1%85%d1%83%d0%b4%d0%b6%d0%b0%d0%bd%d0%b4/",
+      "date": "2025-09-10",
+      "modified": "2025-09-10",
+      "content": "Объявление об открытии нового филиала в городе Худжанд. Филиал предлагает кредитные услуги, депозитные счета с привлекательными ставками, банковские карты, мобильные услуги и международные денежные переводы.",
+      "image": "https://lolcmoliya.tj/wp-content/uploads/2025/09/photo_5332652337430397114_y-e1757477828160.webp",
+      "image_alt": "Opening of Khujand branch LOLC Moliya"
+    },
+    {
+      "title": "День защиты потребителей",
+      "url": "https://lolcmoliya.tj/den-zashiti-potrebiteley/",
+      "date": "2025-04-05",
+      "modified": "2025-04-05",
+      "content": "Статья, посвящённая Всемирному дню прав потребителей (15 марта). Подчёркивается, что «каждый потребитель имеет право на безопасные, прозрачные и доступные финансовые услуги».",
+      "image": "https://lolcmoliya.tj/wp-content/uploads/2025/04/485016662_18300125359209657_201066235633557998_n.webp",
+      "image_alt": "день потребителя"
+    },
+    {
+      "title": "LOLC Молия отмечает праздник весны – Навруз!",
+      "url": "https://lolcmoliya.tj/lolc-moliya-otmechaet-prazdnik-vesni-navruz/",
+      "date": "2025-03-24",
+      "modified": "2025-03-24",
+      "content": "Статья о праздновании традиционного весеннего праздника Навруз с общественными мероприятиями и раздачей подарков.",
+      "images": [
+        {"url": "https://lolcmoliya.tj/wp-content/uploads/2025/03/post-navruz5.webp", "alt": "navruzi"},
+        {"url": "https://lolcmoliya.tj/wp-content/uploads/2025/03/post-navruz3.webp", "alt": "navruzi"},
+        {"url": "https://lolcmoliya.tj/wp-content/uploads/2025/03/post-navruz2.webp", "alt": "navruzi"},
+        {"url": "https://lolcmoliya.tj/wp-content/uploads/2025/03/post-navruz1.webp", "alt": "navruzi"}
+      ]
+    },
+    {
+      "title": "LOLC стала участником системы защиты депозитов",
+      "url": "https://lolcmoliya.tj/lolc-stala-uchastnikom-sistemy-zashhity-dep-2/",
+      "date": "2025-01-23",
+      "modified": "2025-01-23",
+      "content": "Объявление о вступлении LOLC Молия в систему защиты депозитов и сбережений Таджикистана."
+    },
+    {
+      "title": "Открытие новых филиалов",
+      "url": "https://lolcmoliya.tj/otkrytie-novyh/",
+      "date": "2025-01-23",
+      "modified": "2025-01-23",
+      "content": "Объявление об открытии новых филиалов LOLC Молия."
+    }
+  ]
+}
